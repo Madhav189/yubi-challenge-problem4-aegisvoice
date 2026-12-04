@@ -1,4 +1,4 @@
-# Yubi Engineering Campus Challenge — Problem 4: AI Voice Agent Safety & Invariant Verification
+# Yubi Engineering Campus Challenge: Problem 4 – AI Voice Agent Safety & Invariant Verification
 
 - **Candidate Name:** `CHANDARLAPATI MADHAV PRAKASH`
 - **Institution:** `VIT-AP`
